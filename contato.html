@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <title>Noruega</title>
+    <meta charset="utf-8">
+    <meta name="description" content="Trabalho Acadêmico apresentando a Noruega em aspectos Culturais, Geográficos, Históricos, Econômicos e outros">
+    <meta name="keywords" content="Noruega Economia, Cultura, Turismo, História, Geografia">
+    <meta name="author" content="André Mendes">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="refresh" content="3000">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/iconn-removebg-preview.png">
+    <script language="javascript" type="text/javascript">
+        function validar() {
+            var nome = form1.nome.value;
+            var email = form1.email.value;
+            var numero = form1.numero.value;
+            var cidade = form1.cidade.value;
+            var data = form1.data.value;
+            if (data == "") {
+                alert("preencha o campo com a data");
+                form1.data.focus();
+                return false;
+            }
+            if (nome == "") {
+                alert("preencha o campo com seu nome");
+                form1.nome.focus();
+                return false;
+            }
+            if (email == "") {
+                alert("preencha o campo com seu email");
+                form1.email.focus();
+                return false;
+            }
+            if (numero ==  "") {
+                alert("preencha o campo com seu número");
+                form1.numero.focus();
+                return false;
+            }
+            if (cidade ==  "") {
+                alert("preencha o campo com o nome da sua cidade");
+                form1.cidade.focus();
+                return false;
+            }
+        }
+    </script>
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="icon-text">
+                    <a href="index.html"><img src="img/kaka.jpg"> Noruega</a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="geografia.html">Geografia</a></li>
+                        <li><a href="turismo.html">Turismo</a></li>
+                        <li><a href="cultura.html">Curiosidades</a></li>
+                        <li><a href="viajens.html">Viagens</a></li>
+                    </ul>
+                </nav>
+                <div class="btn-contato">
+                    <a href="contato.html"><button>Contato</button></a>
+                </div>
+            </div> <!-- navbar -->
+        </div> <!-- container -->   
+    </header>
+    <br><br><br><br><br>
+        <main>
+            <section id="home">
+                <center><h1> FALE CONOSCO!!! </h1></center>
+            </section>
+        <br><br><br><br><br><br>
+        <center><form name="form1" action="confirmaenvio.html" method="post" netlify>
+            <center><label for="data">Data de nascimento:</label></center>
+            <center><input id="data" name="data" tabindex="3" type="date" pattern="[0-9]{2}\/[0-9]{2}\/[0-9]{4}$" min="1900-01-01" required /><br><br>
+            Nome: <input name="nome" type="text"><br><br>
+            Email: <input name="email" type="email"><br><br>
+            Número: <input name="numero" type="tel" ><br><br>
+            Cidade: <input name="cidade" type="text"><br><br>
+            </center>
+            Informações adicionais:<br><textarea rows="15" cols="50"></textarea><br>
+            <input type="submit" onclick="return validar()">
+            <input type="reset" name="limpar" value="Limpar">
+        </form>
+    </div>
+</section>
+    <!-- Adicione mais seções conforme necessário -->
+</section>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<script src="script.js"></script>
+<hr><center><footer id="footer" style="background-color: #002244; color: white; padding: 20px;">
+    <div class="container">
+        <p>&copy; André Mendes 2024 - Trabalho acadêmico sem fins lucrativos</p>
+        <div align="right"> <a href="#"><img src="img/seta-removebg-preview.png" width="3%"></a></div> 
+    </div>
+</footer></center>
+</body>
+</html>
